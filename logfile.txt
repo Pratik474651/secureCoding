@@ -1,0 +1,4 @@
+[1754631847] Performed backup for sample.txt
+[1754632844] Performed backup for sample.txt
+[1754632932] Performed restore for sample.txt
+[1754633177] Performed delete for sample.txt
